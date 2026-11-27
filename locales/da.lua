@@ -1,0 +1,38 @@
+Locales = Locales or {}
+Locales.da = {
+    blocked       = 'Du kan ikke bruge kameraet lige nu.',
+    no_inventory  = 'ox_inventory kræves for foto-items.',
+    saved         = 'Billedet er gemt i dit inventar',
+    save_failed   = 'Billedet kunne ikke gemmes.',
+    inv_full      = 'Dit inventar er fuldt. Billedet blev ikke gemt.',
+    too_fast      = 'Vent lige et øjeblik før næste billede.',
+    no_one_near   = 'Der er ingen tæt nok på.',
+    shown_to      = 'Du viste billedet til %s',
+    shown_by      = '%s viser dig et billede',
+    not_found     = 'Billedet findes ikke længere.',
+    photo_label   = 'Foto',
+    photo_desc    = 'Taget af %s · %s',
+
+    hold_view     = 'Søger',
+    hold_away     = 'Læg væk',
+    hint_shoot    = 'Tag billede',
+    hint_zoom     = 'Zoom',
+    hint_flash    = 'Blitz',
+    hint_grid     = 'Gitter',
+    hint_back     = 'Sænk',
+    key_lmb       = 'VENSTREKLIK',
+    key_rmb       = 'HØJREKLIK',
+    key_scroll    = 'SCROLL',
+
+    flash_auto    = 'AUTO',
+    flash_on      = 'TIL',
+    flash_off     = 'FRA',
+
+    v_caption     = 'Skriv på bagsiden…',
+    v_show        = 'Vis til nærmeste',
+    v_close       = 'Luk',
+    v_save        = 'Gem',
+    v_taken       = 'Taget',
+    v_by          = 'Af',
+    v_where       = 'Hvor',
+}

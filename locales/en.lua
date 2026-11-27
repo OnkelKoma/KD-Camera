@@ -1,0 +1,38 @@
+Locales = Locales or {}
+Locales.en = {
+    blocked       = 'You can\'t use the camera right now.',
+    no_inventory  = 'ox_inventory is required for photo items.',
+    saved         = 'Photo saved to your inventory',
+    save_failed   = 'The photo could not be saved.',
+    inv_full      = 'Your inventory is full. The photo was not saved.',
+    too_fast      = 'Wait a moment before the next shot.',
+    no_one_near   = 'There is no one close enough.',
+    shown_to      = 'You showed the photo to %s',
+    shown_by      = '%s shows you a photo',
+    not_found     = 'The photo no longer exists.',
+    photo_label   = 'Photo',
+    photo_desc    = 'Taken by %s · %s',
+
+    hold_view     = 'Viewfinder',
+    hold_away     = 'Put away',
+    hint_shoot    = 'Take photo',
+    hint_zoom     = 'Zoom',
+    hint_flash    = 'Flash',
+    hint_grid     = 'Grid',
+    hint_back     = 'Lower',
+    key_lmb       = 'LMB',
+    key_rmb       = 'RMB',
+    key_scroll    = 'SCROLL',
+
+    flash_auto    = 'AUTO',
+    flash_on      = 'ON',
+    flash_off     = 'OFF',
+
+    v_caption     = 'Write on the back…',
+    v_show        = 'Show to nearest',
+    v_close       = 'Close',
+    v_save        = 'Save',
+    v_taken       = 'Taken',
+    v_by          = 'By',
+    v_where       = 'Where',
+}

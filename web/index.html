@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- carrying the camera -->
+<div id="hold" class="pill"></div>
+
+<!-- viewfinder -->
+<div id="vf" class="hidden">
+    <div class="grid"><i></i><i></i><i></i><i></i></div>
+
+    <!-- broadcast (TV camera) -->
+    <div class="bc">
+        <div class="safe action"></div>
+        <div class="safe title"></div>
+        <div class="bc-top">
+            <span class="tally" id="tally">STBY</span>
+            <span id="tc">00:00:00:00</span>
+            <span class="bc-right"><span id="bcFlash"></span><span class="batt"><i></i></span></span>
+        </div>
+        <div class="bc-cross"></div>
+        <div class="bc-bottom">
+            <span id="bcIris">F2.8</span>
+            <div class="rocker"><b>W</b><div class="rk"><i id="rk"></i></div><b>T</b></div>
+            <span id="bcMag">1.0×</span>
+            <span id="bcFocus">∞</span>
+        </div>
+    </div>
+
+    <!-- photo (DSLR electronic viewfinder) -->
+    <div class="ph">
+        <div class="ph-bar top"><span class="mode">P</span><span>RAW+L</span><span class="sp"></span><span id="phFlashTop"></span><span class="batt"><i></i></span></div>
+        <div class="af" id="af">
+            <i></i><i></i><i></i><i></i><i class="c"></i><i></i><i></i><i></i><i></i>
+        </div>
+        <div class="ph-zoom"><div class="sc"><i id="phZoom"></i></div><span id="phMm">24 mm</span></div>
+        <div class="ph-bar bottom">
+            <span>1/250</span><span>F5.6</span><span>ISO AUTO</span>
+            <span class="sp"></span>
+            <span id="phFlash"></span>
+            <span id="phFocus">∞</span>
+            <span class="count">[<b id="phCount">0</b>]</span>
+        </div>
+    </div>
+
+    <div id="hints" class="hints"></div>
+</div>
+
+<div id="shutter"></div>
+<div id="flashfx"></div>
+
+<!-- saved toast -->
+<div id="saved"><img id="savedImg" alt=""><span id="savedTxt"></span></div>
+
+<!-- photo viewer -->
+<div id="viewer" class="hidden">
+    <div class="backdrop" data-act="close"></div>
+    <div class="print-wrap">
+        <div class="shown" id="vShown"></div>
+        <div class="print" id="print">
+            <div class="img"><img id="vImg" alt=""></div>
+            <input id="vCaption" maxlength="120" spellcheck="false" autocomplete="off">
+            <div class="caption-ro" id="vCaptionRo"></div>
+        </div>
+        <div class="meta">
+            <div><small id="lTaken"></small><b id="vTaken"></b></div>
+            <div><small id="lBy"></small><b id="vBy"></b></div>
+            <div><small id="lWhere"></small><b id="vWhere"></b></div>
+        </div>
+        <div class="actions">
+            <button id="vShow" data-act="show"></button>
+            <button id="vClose" data-act="close" class="ghost"></button>
+        </div>
+    </div>
+</div>
+
+<canvas id="gameCanvas" style="display:none"></canvas>
+<script src="app.js"></script>
+</body>
+</html>
