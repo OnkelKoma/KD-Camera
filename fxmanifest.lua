@@ -5,7 +5,8 @@ lua54 'yes'
 name 'kd_camera'
 author 'Koma Development · komadev.dk'
 description 'KD-Camera – real photos as inventory items: news camera + DSLR, zoom, flash and a photo viewer'
-version '1.0.0'
+version '1.0.1'
+distribution 'free' -- free (MIT, GitHub) | paid (Tebex) | koma-club (Koma Club only, never on GitHub)
 repository 'https://github.com/OnkelKoma/KD-Camera'
 
 shared_scripts {
@@ -17,11 +18,13 @@ shared_scripts {
 client_scripts {
     'client/bridge.lua',
     'client/main.lua',
+    'client/version.lua',
 }
 
 server_scripts {
     '@oxmysql/lib/MySQL.lua',
     'server/main.lua',
+    'server/version.lua',
 }
 
 ui_page 'web/index.html'

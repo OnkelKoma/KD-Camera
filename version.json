@@ -1,0 +1,8 @@
+{
+  "version": "1.0.1",
+  "critical": false,
+  "changelog": [
+    "1.0.1: Indbygget opdateringstjek: serverkonsollen og admins får besked, når en ny version er ude"
+  ],
+  "download": "https://komadev.dk"
+}

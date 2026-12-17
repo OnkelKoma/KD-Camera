@@ -239,3 +239,7 @@ If you like it, a ⭐ on GitHub is much appreciated!
 <sub>Made by <a href="https://komadev.dk">Koma Development</a> · <a href="https://discord.gg/komadev">discord.gg/komadev</a></sub>
 
 </div>
+
+## What's new in 1.0.1
+
+- Built-in update check: the server console and admins are told when a new version is out
